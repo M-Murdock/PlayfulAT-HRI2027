@@ -10,9 +10,9 @@
 
   <!-- Top Navigation Bar (Exact Page Order + Contact Us on Far Right) -->
   <header class="navbar">
-    <nav class="nav-container">
+    <nav class="nav-container" aria-label="Primary Navigation">
       <div class="nav-links">
-        <a href="#overview">Overview</a>
+        <a href="#overview" class="active">Overview</a>
         <a href="#cfp">Call for Papers</a>
         <a href="#virtual">Virtual</a>
         <a href="#schedule">Schedule</a>
@@ -22,7 +22,7 @@
         <a href="#sponsors">Sponsors</a>
       </div>
       <div class="nav-contact">
-        <a class="contact-btn" href="mailto:elaine@example.edu?cc=maya@cs.washington.edu,jared@example.edu,vinitha@example.edu&subject=Playful%20AT%20HRI%202027%20Workshop%20Inquiry">
+        <a class="contact-btn" href="mailto:elaine.short@tufts.edu?cc=kat.allen@tufts.edu,maya@cs.washington.edu,jared@example.edu,vinitha@example.edu&subject=Playful%20Assistive%20Robotics%20Workshop%20(HRI%202027)">
           Contact Us
         </a>
       </div>
@@ -31,15 +31,18 @@
 
   <main class="container">
 
-    <!-- Hero / Header Section -->
+    <!-- Hero / Overview Section -->
     <section id="overview" class="hero">
       <h1><strong>Designing New Approaches to Playful Assistive Robotics</strong></h1>
-      <p class="meta"><strong>[Date, e.g., March 8, 2027] @ [Time, e.g., 9:00 AM – 12:30 PM]</strong></p>
-      <p class="venue">In conjunction with <a href="https://humanrobotinteraction.org/2027/" target="_blank" rel="noopener">HRI 2027</a></p>
+      <p class="meta"><strong>Monday, March 8, 2027 @ 8:30 AM – 12:30 PM</strong> &bull; Santa Clara, California, USA (In Person)</p>
+      <p class="venue">In conjunction with <a href="https://humanrobotinteraction.org/2027/" target="_blank" rel="noopener">the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027)</a></p>
 
       <div class="blurb">
         <p>
-          This half-day workshop addresses the problems of [insert workshop blurb—e.g., expanding physically assistive robotics beyond functional activities of daily living toward leisure, recreation, and playful self-expression...].
+          Assistive and socially assistive robotics have focused heavily on restoring function and supporting participation in daily living, education, work, and health. These are critical domains, but they are not the only activities of a life well-lived. Play, recreation, humor, creative expression, and playful social connection are essential to wellbeing for people of all ages, and disabled people have long made, hacked, decorated, and played with their assistive technology to make it their own. Yet play has received little attention in assistive robotics, and the emerging work on robotic play mostly treats the robot as the creative entity rather than asking how a robot can shape or enable a person's own creativity.
+        </p>
+        <p>
+          This workshop explores the playful use of assistive robotics. We bring together the creativity of assistive technology users and designers with the expressive capabilities of robots. We frame assistive technology broadly, recognizing that most technology is fundamentally assistive, and we welcome not only accessibility experts but anyone interested in using robots, designing robots, or playing with or near robots. The workshop opens with lightning talks or a poster session based on participant submissions and centers on a two-hour, hands-on speculative design session that combines a mini-DREEM media exploration, bodystorming, and prototyping with paper prototypes, robot puppets, and real robots. The outcome will be a public website of speculative designs for playful assistive human-robot interaction, informed by the professional expertise and lived experience of participants.
         </p>
       </div>
     </section>
@@ -50,13 +53,123 @@
     <section id="cfp">
       <h2>Call for Papers</h2>
       <p>
-        We invite researchers, designers, clinicians, and community members to submit short papers (2–4 pages, excluding references, in ACM HRI format) exploring playful, recreational, and ability-based approaches to assistive human-robot interaction.
+        <strong>Submission Site (EasyChair):</strong> <a href="#">[Insert EasyChair URL]</a>
       </p>
+
+      <h3>Important Dates</h3>
+      <p class="note">All deadlines are 11:59 PM Anywhere on Earth (AoE).</p>
+      <ul class="dates-list">
+        <li><strong>Submission Deadline:</strong> January 29, 2027</li>
+        <li><strong>Notification of Acceptance:</strong> February 12, 2027</li>
+        <li><strong>Accommodation Requests:</strong> February 15, 2027</li>
+        <li><strong>Camera-Ready Version Due:</strong> February 26, 2027</li>
+        <li><strong>Workshop:</strong> Monday, March 8, 2027, 8:30 AM – 12:30 PM</li>
+      </ul>
+
+      <h3>Topics of Interest</h3>
+      <p>We invite contributions that connect one or more of the following (early-stage work and open questions are welcome; a working robot or completed user study is not required):</p>
       <ul>
-        <li><strong>Submission Deadline:</strong> [Insert Date, e.g., January 15, 2027]</li>
-        <li><strong>Notification of Acceptance:</strong> [Insert Date]</li>
-        <li><strong>Camera-Ready Deadline:</strong> [Insert Date]</li>
-        <li><strong>Submission Portal:</strong> <a href="#">[Insert OpenReview / EasyChair / Google Form Link]</a></li>
+        <li>Playful uses of assistive technology (AT)</li>
+        <li>AT with the potential to affect social and emotional relationships</li>
+        <li>Playful technology with potential assistive uses</li>
+        <li>Play, technology, and robotics</li>
+        <li>Observations or studies of play and playful social interaction, including situated play design and speculative design</li>
+        <li>Speculative designs of playful interactions for existing assistive robots</li>
+        <li>Humor, self-expression, customization, and identity in assistive robots</li>
+        <li>End-user authoring or programming of expressive and playful robot behavior</li>
+        <li>Mixed-ability play, and play among disabled people, families, friends, and care partners</li>
+        <li>Methods, ethics, and accessibility of designing playful robots with disabled communities</li>
+        <li>Critical perspectives on play, productivity, and the "business of survival" framing of assistive robotics</li>
+      </ul>
+
+      <h3>Submission Tracks</h3>
+      <p>
+        All submissions are <strong>up to 2 pages, excluding references</strong>, in the ACM <code>sigconf</code> format (LaTeX or Word). Tracks 2 and 3 may add one optional appendix page for figures, sketches, storyboards, or a media log. Please indicate your track in the title or abstract field on EasyChair. <strong>Submissions should not be anonymized.</strong>
+      </p>
+
+      <div class="track-card">
+        <h4>Track 1: Position Papers and Experience Reports</h4>
+        <p>Share a perspective, experience, or early-stage project. Examples include:</p>
+        <ul>
+          <li>A position paper defending a thesis about play and assistive robots</li>
+          <li>A report on experiences with playful uses of assistive technology, or playful experiences with assistive robots (including first-person accounts from AT users)</li>
+          <li>Early-stage research, a design, a prototype, or a study plan related to the topics above</li>
+          <li>Reflections from clinical, industry, educational, maker, or community practice</li>
+        </ul>
+      </div>
+
+      <div class="track-card">
+        <h4>Track 2: DREEM Process Culminating in a Speculative Design</h4>
+        <p>
+          DREEM (<em>Disability-Related Empathy from Existing Media</em>; Baltaxe-Admony, Duval, and Ringland, <a href="https://dl.acm.org/doi/fullHtml/10.1145/3663548.3675642" target="_blank" rel="noopener">ASSETS 2024</a>) is a design method that moves designers from empathy to enculturation by learning from media that disabled people have already created and shared. Complete a short DREEM process, connect it to your own research or practice, and end with a speculative design for playful assistive robotics:
+        </p>
+        <ol>
+          <li><strong>Discover existing media.</strong> Find media created by disabled people that relate to play, humor, creativity, assistive technology, or robots (e.g., TikTok or YouTube videos, Instagram posts, blogs, podcasts, books, films, art). Community hashtags and creators' own recommendations are good starting points.</li>
+          <li><strong>Close reading.</strong> Carefully read, watch, or listen to the media. Note what is and is not shown, who made it and for whom, and where play, technology, and self-expression appear.</li>
+          <li><strong>Reflective journaling.</strong> Reflect on what you learned, what surprised you, and which of your assumptions were challenged.</li>
+          <li><strong>Aggregation.</strong> Bring your insights together and identify "play potentials": existing playful moments or practices that a design could build on.</li>
+          <li><strong>Speculative design.</strong> Propose a playful assistive robot interaction (or a playful feature for an existing assistive robot) grounded in what you found.</li>
+        </ol>
+        <p>
+          Your paper should briefly describe your media sources, your key insights, and your speculative design. The optional appendix can hold a media log (with links) and sketches.
+        </p>
+        <p class="guideline-note">
+          <strong>DREEM Guidelines:</strong> Use only publicly broadcast content, and respect creators' ongoing choices about access: cite and link to the original source rather than downloading or re-hosting it, and credit creators for their work. Collect media manually (no automated scraping), follow each platform's terms of service, avoid content featuring children, and represent creators respectfully. If you want to contact creators, interview people, or collect other data from people, follow your own institution's human subjects review process first.
+        </p>
+      </div>
+
+      <div class="track-card">
+        <h4>Track 3: Situated Play Design Process Culminating in a Speculative Design</h4>
+        <p>
+          Situated Play Design (SPD; Altarriba Bertran, Márquez Segura, Duval, and Isbister, <a href="https://dl.acm.org/doi/10.1145/3363384.3363400" target="_blank" rel="noopener">DIS 2019</a>) is an approach to designing playful technology that starts by uncovering playful engagement that already exists in context, and uses it as design material. Complete a short SPD process and end with a speculative design for playful assistive robotics:
+        </p>
+        <ol>
+          <li><strong>Chase the play.</strong> Observe or recall a setting where play is happening or could happen and where assistive technology or robots are (or could be) present: a home, a clinic, a classroom, a makerspace, a park, a game night, a lab, or your own everyday life. Identify "play potentials": existing playful interactions, rituals, jokes, games, or workarounds that are already meaningful in that context.</li>
+          <li><strong>Enhance the play.</strong> Develop a speculative design in which an assistive robot (real or imagined) supports, amplifies, or joins in on those play potentials without taking them over.</li>
+          <li><strong>Deploy the play (optional).</strong> Describe how the design could be tried out in context, or report a quick test such as a bodystorm, a puppet or Wizard-of-Oz enactment, or a paper prototype.</li>
+        </ol>
+        <p>
+          Your paper should describe the context and play potentials you observed, your speculative design, and what you learned. The optional appendix can hold photos (of artifacts or settings), storyboards, or sketches.
+        </p>
+        <p class="guideline-note">
+          <strong>SPD Guidelines:</strong> Autoethnographic observation of your own everyday life, observation of public settings without recording identifiable people, and analysis of published media are all good options. If your observations involve interacting with, recording, or collecting information from other people, follow your own institution's human subjects review process first, and share images of people only with their permission.
+        </p>
+      </div>
+
+      <h3>Accessibility and Alternative Formats</h3>
+      <p>
+        We want this workshop to be accessible to everyone. Please make your PDF accessible (tagged headings, alt text for figures, and readable color contrast). If a written paper is a barrier, you may instead submit a short video or audio recording (up to 5 minutes, with captions or a transcript), or contact the organizers to discuss another format. The workshop room will be accessible. Please tell us about accommodation needs (for example, ASL interpretation, captioning, large-print or electronic materials, seating, breaks, or a quiet space) when you submit or register, and no later than <strong>February 15, 2027</strong>.
+      </p>
+
+      <h3>Not Submitting? You Can Still Join</h3>
+      <p>
+        We especially welcome assistive technology users, members of the disability community (including the San Francisco Bay Area disability community), clinicians such as physical and occupational therapists, and people from industry who would like to attend and take part in the design session without submitting a paper. Please contact the organizers. If registration cost is a barrier, let us know and we will try to help.
+      </p>
+
+      <h3>Review Criteria</h3>
+      <p>Each submission will receive a constructive review focused on its potential to enrich the workshop discussion, not on publication polish:</p>
+      <ul>
+        <li><strong>Relevance to the workshop:</strong> Does the submission offer a meaningful connection to play, assistive technology, accessibility, or robotics within the scope of the workshop?</li>
+        <li><strong>Potential to contribute to interesting discussions:</strong> Does the submission introduce an interesting question, perspective, observation, or design opportunity?</li>
+        <li><strong>Attention to people and context:</strong> Does the submission consider the needs, preferences, agency, and/or lived experiences of the people involved?</li>
+        <li><strong>Clarity:</strong> Are the core ideas understandable and supported in a way that is appropriate to the stage of the work?</li>
+      </ul>
+
+      <h3>Presentation and Publication</h3>
+      <ul>
+        <li>At least one author of each accepted submission must attend the workshop in person and register for it through HRI 2027.</li>
+        <li>Accepted submissions will be presented as lightning talks or posters (depending on the number of participants).</li>
+        <li>Workshop submissions are archival. Accepted submissions will be published with the ACM/IEEE HRI 2027 conference proceedings and posted on the workshop website.</li>
+        <li>Authors of accepted submissions will be invited to contribute to a special issue of the <em>ACM SIGACCESS Accessibility and Computing</em> newsletter.</li>
+        <li>Designs produced during the workshop will be shared on a public website, hosted at Tufts University, with credit given as each participant prefers. If participants are interested, we will also write a white paper on the designs and design processes.</li>
+      </ul>
+
+      <h3>References</h3>
+      <ul class="references-list">
+        <li>Leya Breanna Baltaxe-Admony, Jared Duval, and Kathryn E. Ringland. 2024. DREEM: Moving from Empathy to Enculturation in Disability-Related Human-Centered Design. In <em>Proceedings of ASSETS '24</em>. <a href="https://doi.org/10.1145/3663548.3675642" target="_blank" rel="noopener">https://doi.org/10.1145/3663548.3675642</a></li>
+        <li>Ferran Altarriba Bertran, Elena Márquez Segura, Jared Duval, and Katherine Isbister. 2019. Chasing Play Potentials: Towards an Increasingly Situated and Emergent Approach to Everyday Play Design. In <em>Proceedings of DIS '19</em>. <a href="https://doi.org/10.1145/3322276.3322325" target="_blank" rel="noopener">https://doi.org/10.1145/3322276.3322325</a></li>
+        <li>Ferran Altarriba Bertran, Elena Márquez Segura, Jared Duval, and Katherine Isbister. 2019. Designing for Play that Permeates Everyday Life: Towards New Methods for Situated Play Design. In <em>Proceedings of Halfway to the Future (HTTF '19)</em>. <a href="https://doi.org/10.1145/3363384.3363400" target="_blank" rel="noopener">https://doi.org/10.1145/3363384.3363400</a></li>
+        <li>Jared Duval, Ferran Altarriba Bertran, Siying Chen, Melissa Chu, Divya Subramonian, Austin Wang, Geoffrey Xiang, Sri Kurniawan, and Katherine Isbister. 2021. Chasing Play on TikTok from Populations with Disabilities to Inspire Playful and Inclusive Technology Design. In <em>Proceedings of CHI '21</em>. <a href="https://doi.org/10.1145/3411764.3445303" target="_blank" rel="noopener">https://doi.org/10.1145/3411764.3445303</a></li>
       </ul>
     </section>
 
@@ -64,13 +177,9 @@
 
     <!-- Virtual Participation -->
     <section id="virtual">
-      <h2>Virtual Participation</h2>
+      <h2>Virtual Participant</h2>
       <p>
-        Remote attendees can join the live stream and Q&amp;A sessions via Zoom:
-      </p>
-      <p>
-        <strong>Zoom Link:</strong> <a href="#">[Insert Zoom URL — Available closer to workshop date]</a><br />
-        <strong>Passcode:</strong> [TBD]
+        <strong>Zoom Link:</strong> <a href="#">[Insert Zoom Link — Available closer to March 8, 2027]</a>
       </p>
     </section>
 
@@ -88,28 +197,36 @@
         </thead>
         <tbody>
           <tr>
-            <td>09:00 – 09:15</td>
-            <td>Opening Remarks &amp; Workshop Overview</td>
+            <td>8:30 AM</td>
+            <td>Welcome and Introductions</td>
           </tr>
           <tr>
-            <td>09:15 – 10:00</td>
-            <td>Invited Keynote 1: [Speaker Name]</td>
+            <td>9:00 AM</td>
+            <td>Lightning Talks or Poster Session</td>
           </tr>
           <tr>
-            <td>10:00 – 10:30</td>
-            <td>Coffee Break &amp; Interactive Robot Demo</td>
+            <td>10:00 AM</td>
+            <td>
+              <strong>Speculative Design of Playful Assistive Robotics</strong>
+              <ul class="schedule-sublist">
+                <li>Introduction and group formation</li>
+                <li>Mini-DREEM media exploration</li>
+                <li>Bodystorming / prototyping</li>
+                <li>Documentation and presentation preparation</li>
+              </ul>
+            </td>
           </tr>
           <tr>
-            <td>10:30 – 11:15</td>
-            <td>Contributed Lightning Talks</td>
+            <td>12:00 PM</td>
+            <td>Design Presentations</td>
           </tr>
           <tr>
-            <td>11:15 – 12:00</td>
-            <td>Invited Keynote 2 &amp; Panel Discussion</td>
+            <td>12:15 PM</td>
+            <td>Closing and Next Steps</td>
           </tr>
           <tr>
-            <td>12:00 – 12:30</td>
-            <td>Breakout Design Activity &amp; Closing</td>
+            <td>12:30 PM</td>
+            <td>End</td>
           </tr>
         </tbody>
       </table>
@@ -120,20 +237,17 @@
     <!-- Invited Speakers -->
     <section id="speakers">
       <h2>Invited Speakers</h2>
+      <p><em>Invited speakers will be announced soon.</em></p>
+      <!-- Uncomment and duplicate cards once speakers are confirmed:
       <div class="people-grid">
         <div class="person-card">
-          <div class="avatar-placeholder">Photo</div>
-          <h3>[Speaker Name 1]</h3>
-          <p class="affiliation">[Institution / Lab]</p>
-          <p class="talk-title"><em>Talk: [TBD]</em></p>
-        </div>
-        <div class="person-card">
-          <div class="avatar-placeholder">Photo</div>
-          <h3>[Speaker Name 2]</h3>
-          <p class="affiliation">[Institution / Lab]</p>
-          <p class="talk-title"><em>Talk: [TBD]</em></p>
+          <img src="assets/speaker1.jpg" alt="Photo of [Speaker Name]" />
+          <h3><a href="[Speaker Website URL]" target="_blank" rel="noopener">[Speaker Name]</a></h3>
+          <p class="school">[School / Institution]</p>
+          <p class="role">[Title of Person]</p>
         </div>
       </div>
+      -->
     </section>
 
     <hr />
@@ -141,15 +255,7 @@
     <!-- Accepted Papers -->
     <section id="papers">
       <h2>Accepted Papers</h2>
-      <p><em>Accepted papers and PDF links will be posted here following the review notification deadline.</em></p>
-      <!-- Uncomment once papers are accepted:
-      <ul class="paper-list">
-        <li>
-          <strong>Paper Title Here</strong> — Author 1, Author 2, Author 3
-          [<a href="#">PDF</a>]
-        </li>
-      </ul>
-      -->
+      <p><em>Accepted papers will be posted here following notification on February 12, 2027.</em></p>
     </section>
 
     <hr />
@@ -160,30 +266,50 @@
       <div class="people-grid">
         <div class="person-card">
           <div class="avatar-placeholder">Photo</div>
+          <h3><a href="#" target="_blank" rel="noopener">Katherine Allen</a></h3>
+          <p class="school">Tufts University</p>
+          <p class="role">[Title]</p>
+        </div>
+        <div class="person-card">
+          <div class="avatar-placeholder">Photo</div>
+          <h3><a href="#" target="_blank" rel="noopener">Mavis Murdock</a></h3>
+          <p class="school">Tufts University</p>
+          <p class="role">[Title]</p>
+        </div>
+        <div class="person-card">
+          <div class="avatar-placeholder">Photo</div>
           <h3><a href="https://evolone.netlify.app/" target="_blank" rel="noopener">Evolone Layne</a></h3>
-          <p class="affiliation">University of Washington</p>
+          <p class="school">University of Washington</p>
+          <p class="role">Ph.D. Student</p>
         </div>
         <div class="person-card">
           <div class="avatar-placeholder">Photo</div>
-          <h3>Elaine [Last Name]</h3>
-          <p class="affiliation">[Institution]</p>
+          <h3><a href="#" target="_blank" rel="noopener">Vinitha Ranganeni</a></h3>
+          <p class="school">Stanford University</p>
+          <p class="role">[Title]</p>
         </div>
         <div class="person-card">
           <div class="avatar-placeholder">Photo</div>
-          <h3>Maya Cakmak</h3>
-          <p class="affiliation">University of Washington</p>
+          <h3><a href="#" target="_blank" rel="noopener">Maya Cakmak</a></h3>
+          <p class="school">University of Washington</p>
+          <p class="role">Associate Professor</p>
         </div>
         <div class="person-card">
           <div class="avatar-placeholder">Photo</div>
-          <h3>Jared [Last Name]</h3>
-          <p class="affiliation">[Institution]</p>
+          <h3><a href="#" target="_blank" rel="noopener">Jared Duval</a></h3>
+          <p class="school">Northern Arizona University</p>
+          <p class="role">Assistant Professor</p>
         </div>
         <div class="person-card">
           <div class="avatar-placeholder">Photo</div>
-          <h3>Vinitha [Last Name]</h3>
-          <p class="affiliation">[Institution]</p>
+          <h3><a href="#" target="_blank" rel="noopener">Elaine Schaertl Short</a></h3>
+          <p class="school">Tufts University</p>
+          <p class="role">Assistant Professor</p>
         </div>
       </div>
+      <p class="contact-footer">
+        Questions? Contact <a href="mailto:kat.allen@tufts.edu">Katherine Allen (kat.allen@tufts.edu)</a> or <a href="mailto:elaine.short@tufts.edu">Elaine Schaertl Short (elaine.short@tufts.edu)</a>.
+      </p>
     </section>
 
     <hr />
@@ -192,20 +318,45 @@
     <section id="sponsors">
       <h2>Sponsors</h2>
       <div class="sponsors-row">
-        <div class="sponsor-item">Hello Robot</div>
-        <div class="sponsor-item">Stanford Robotics</div>
-        <!-- Replace text divs above with <img> tags once you add logo files:
-        <img src="assets/hello-robot.png" alt="Hello Robot" />
-        <img src="assets/stanford-robotics.png" alt="Stanford Robotics" />
-        -->
+        <a href="https://hello-robot.com/" target="_blank" rel="noopener" class="sponsor-logo-link">
+          <img src="assets/hello-robot.png" alt="Hello Robot logo" />
+        </a>
+        <a href="https://robotics.stanford.edu/" target="_blank" rel="noopener" class="sponsor-logo-link">
+          <img src="assets/stanford-robotics.png" alt="Stanford Robotics logo" />
+        </a>
       </div>
     </section>
 
   </main>
 
   <footer>
-    <p>Playful Assistive Robotics Workshop @ HRI 2027</p>
+    <p>Designing New Approaches to Playful Assistive Robotics &bull; HRI 2027 Workshop</p>
   </footer>
+
+  <!-- Active Menu Tab ScrollSpy -->
+  <script>
+    const sections = document.querySelectorAll("main section[id]");
+    const navLinks = document.querySelectorAll(".nav-links a");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute("id");
+            navLinks.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+            });
+          }
+        });
+      },
+      {
+        rootMargin: "-20% 0px -65% 0px",
+        threshold: 0
+      }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  </script>
 
 </body>
 </html>
